@@ -1,5 +1,4 @@
 #!/usr/bin/node
-// Print string “Javascript is amazing”
-
-const myVar = 'Javascript is amazing';
+/* Print a variable const */
+const myVar = 'JavaScript is amazing';
 console.log(myVar);
